@@ -1,6 +1,6 @@
 # Sistema de Guardia • Guardia y Triage Hospitalario
 
-Sistema hospitalario integral desarrollado con **Python (FastAPI + SQLModel + WebSockets)** y **React 19 (TypeScript + Vite + Tailwind CSS v4)**, optimizado para operar en red local hospitalaria (LAN) con sincronización en tiempo real entre terminales.
+Sistema hospitalario integral desarrollado con **Python (FastAPI + SQLModel + WebSockets)** y **React 19 (TypeScript + Vite + Tailwind CSS v4)**, optimizado para operar en red local  con sincronización en tiempo real entre terminales.
 
 ## Características Principales
 - **Tiempo Real (WebSockets):** Actualización instantánea entre Mesa de Entrada, Enfermería (Triage), Consultorios Médicos y Pantalla de Sala de Espera sin recargas ni polling constante.
